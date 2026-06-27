@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Mariage Judeline et Jean Nerva</title>
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+  text-align: center;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #cee8d0;
+  margin-top: 50px;
+  padding: 10px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #b76e79;
+  font-size: 42px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #b76e79;
+}
+
+p {
+  color: #090909;
+  line-height: 1.6;
+}
+    
+
+   
+  </style>
+
+</head>
+
+<body>
+  <div id="overlay" style="
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background-color:#fffaf5;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  z-index:9999;
+">
+
+  <h2 style="color:#b76e79;">Bienvenue 💍</h2>
+
+  <button onclick="startMusic()" style="
+    background-color:#b76e79;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+  ">
+    Entrez dans notre univers ✨
+  </button>
+
+</div>
+
+<h1>Nous nous marions 💍</h1>
+
+<p>
+Depuis notre première rencontre, une évidence s’est imposée à nous :<br>
+nous étions faits l’un pour l’autre.<br><br>
+
+Aujourd’hui, nous nous unissons pour la vie,<br>
+et serions heureux de vous avoir à nos côtés.
+</p>
+
+<img src="photo.jpg" width="300" style="border-radius:20px;">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+setInterval(() => {
+  confetti({
+    particleCount: 50,
+    spread: 70,
+    origin: { y: 0.6 }
+  });
+}, 800);
+</script>
+<br><br>
+
+<h2>Notre invitation 💌</h2>
+
+
+<div style="display:flex; justify-content:center;">
+  <img src="invitation.png" width="300" style="
+    border-radius:20px;
+    box-shadow:0px 10px 30px rgba(0,0,0,0.15);
+  ">
+</div>
+
+<a href="invitation.png" download style="text-decoration:none; background-color:#b76e79; color:white; padding:10px 20px; border-radius:10px;">
+  Télécharger l'invitation 💌
+</a>
+<br><br>
+<br><br>
+
+<h2>Code vestimentaire ✨</h2>
+
+<p style="
+  max-width:500px;
+  margin:auto;
+  line-height:1.8;
+  font-style:italic;
+  color:#0f0e0e;
+">
+Aucune exigence particulière, nous vous laissons le soin de choisir une tenue élégante en accord avec l’esprit de cette journée.
+</p>
+<br><br>
+ <h2 id="countdown"></h2>
+  <p style="
+  color:#b76e79;
+  font-style:italic;
+  font-size:14px;
+  letter-spacing:1px;
+  margin-top:-10px;
+">
+
+<hr style="width:50px; border:1px solid #b76e79; margin:20px auto;">
+Réponse souhaitée avant le 1er septembre 2026
+</p>
+<h2>Confirmez votre présence 💍</h2>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSf7wVwLoSLfuy8PV_xXVRi7lTj4m7GCr1Kwx6r5tKY7qgrJiA/viewform?usp=publish-editor" target="_blank" style="
+  text-decoration:none;
+  background-color:#77b88a;
+  color:white;
+  padding:12px 25px;
+  border-radius:10px;
+  font-size:16px;
+">
+  Répondre à l'invitation 💌
+</a>
+   
+
+</form>
+
+</div>
+<script>
+var dateMariage = new Date("October 31, 2026 00:00:00").getTime();
+
+var x = setInterval(function() {
+
+  var maintenant = new Date().getTime();
+  var distance = dateMariage - maintenant;
+
+  var jours = Math.floor(distance / (1000 * 60 * 60 * 24));
+
+  document.getElementById("countdown").innerHTML =
+  "J-" + jours + " avant le grand jour 💍";
+
+}, 1000);
+</script>
+<audio id="music">
+  <source src="musique.mp4" type="audio/mp4">
+</audio>
+
+<script>
+function startMusic() {
+  document.getElementById("music").play();
+  document.getElementById("overlay").style.display = "none";
+}
+</script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
